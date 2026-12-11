@@ -1,7 +1,6 @@
 class Schemacard < Formula
   desc "Self-hosted knowledge service for your databases, served to AI agents over MCP"
   homepage "https://github.com/labdrian-ai/schemacard"
-  version "0.2.0"
   license "MIT"
 
   on_macos do
