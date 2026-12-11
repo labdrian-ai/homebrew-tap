@@ -5,23 +5,23 @@ class Schemacard < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/labdrian-ai/schemacard/releases/download/v0.2.0/schemacard-v0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "3bafcdae02a700c0effab2aca450e37d1168df4172f17aeb905412c0014be088"
+      url "https://github.com/labdrian-ai/schemacard/releases/download/v0.3.0/schemacard-v0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "c5d7e2732cc2e9457a875267aaa4229489e1c34e232854d1f39dbd10886dcb2e"
     end
     on_intel do
-      url "https://github.com/labdrian-ai/schemacard/releases/download/v0.2.0/schemacard-v0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "7cafc89811bae9ce81316bddad7a870b59c4d5ef786ae72c077ab154416d5bd9"
+      url "https://github.com/labdrian-ai/schemacard/releases/download/v0.3.0/schemacard-v0.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "e2ac591db756d24f55e9edce7c31cc398382dfc1be0f3197ea2a24ccb89ceee7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/labdrian-ai/schemacard/releases/download/v0.2.0/schemacard-v0.2.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "9b4dc1fcfa92887b1816ef248a184b99d61fd87571365a76aaace8022943a77c"
+      url "https://github.com/labdrian-ai/schemacard/releases/download/v0.3.0/schemacard-v0.3.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "b79d8bb166bff615195064071e323c60cc817ddba90c0bcdc6893c552189ed48"
     end
     on_intel do
-      url "https://github.com/labdrian-ai/schemacard/releases/download/v0.2.0/schemacard-v0.2.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "ff0b3c07ec6df8ee149b8cb7c9e5580b0fd25c8f7f97084d122f6e6a522c7597"
+      url "https://github.com/labdrian-ai/schemacard/releases/download/v0.3.0/schemacard-v0.3.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "d117db5384b6fb066e1f9960905534146ddc0a339ebc46b50720a0c20a1b9e82"
     end
   end
 
